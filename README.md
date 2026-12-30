@@ -17,7 +17,7 @@ BrainHub 是超级大脑的对外品牌名。一套产品无关的「外置大�
 
 ```text
 skills/
-└── agent-super-brain/
+└── brainhub/
     ├── SKILL.md
     ├── README.md
     ├── LICENSE
