@@ -1,4 +1,4 @@
-# BrainHub（agent-super-brain）
+# BrainHub
 
 BrainHub 是超级大脑的对外品牌名。一套产品无关的「外置大脑」搭建与维护技能：让多个 Agent、专家或自动化任务共读同一份知识库，按统一规范写入、自检与迭代。
 
